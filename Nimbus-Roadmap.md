@@ -80,7 +80,7 @@ tasks are specified in the same level of detail.
   Sub-tasks:
   - CI tests for all libraries
   - Validate that the entire history of Ethereum can be executed by Nimbus
-  - Do we fit in a certain memory/compute budget?
+  - Check that we fit in a certain memory/compute budget?
 
 ### 7. Node discovery
 
