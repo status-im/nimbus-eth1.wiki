@@ -324,6 +324,10 @@ tasks are specified in the same level of detail.
 
   PY-EVM Implementation Roadmap:
   - https://github.com/ethereum/py-evm/issues/190
+  
+  Prysmatic Labs GO Implementation Roadmap:
+  - https://github.com/prysmaticlabs/geth-sharding/blob/master/sharding/README.md
+  - https://medium.com/@rauljordan/ethereum-sharding-update-prysmatic-labs-implementation-roadmap-c625cd013aeb
 
   Sub-tasks:
   * [ ] Shard monitoring/switching
