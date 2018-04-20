@@ -319,8 +319,7 @@ tasks are specified in the same level of detail.
 
 ### 18. Sharding daemon
 
-  - https://github.com/ethereum/sharding/blob/develop/docs/doc.md
-  - https://github.com/ethereum/wiki/wiki/Sharding-FAQ
+  - https://github.com/ethereum/wiki/wiki/Sharding-introduction-and-R&D
 
   PY-EVM Implementation Roadmap:
   - https://github.com/ethereum/py-evm/issues/190
