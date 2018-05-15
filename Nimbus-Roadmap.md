@@ -37,7 +37,7 @@ tasks are specified in the same level of detail.
   It doesn't seem mandatory for the implementation.
 
 
-### 4. Ethereum Bloom Filter
+### 4. Ethereum Bloom Filter (COMPLETED)
 
   Bloom filters are used for efficient monitoring of the transaction
   logs/events, stored in the receipt trie of the blockchain, for topic
@@ -88,7 +88,7 @@ tasks are specified in the same level of detail.
   - Validate that the entire history of Ethereum can be executed by Nimbus
   - Check that we fit in a certain memory/compute budget?
 
-### 7. Node discovery
+### 7. Node discovery (v4 COMPLETED)
 
   - https://github.com/ethereum/devp2p/blob/master/rlpx.md#node-discovery
 
@@ -464,5 +464,4 @@ tasks are specified in the same level of detail.
   Test the implementation of all building block libraries such as RLP,
   the Tries, the VM, etc through a fuzzer such as afl-fuzz. Teach the
   fuzzer about Nim.
-
 
