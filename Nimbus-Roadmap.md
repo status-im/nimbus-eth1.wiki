@@ -446,6 +446,7 @@ tasks are specified in the same level of detail.
   * [ ] Define various UIs for Nimbus (Web UI, GUI, etc)
   * [ ] Android build / CI test suite
   * [ ] iOS build / CI test suite
+  * [ ] Auto-update
 
 
 ### 26. Nim smart contract development
