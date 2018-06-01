@@ -11,7 +11,9 @@ tasks are specified in the same level of detail.
   
   * RLP
   * ETHASH
+
     Remaining tasks:
+
     [ ] GPU Mining
     [ ] Mining with Stratum server support
 
