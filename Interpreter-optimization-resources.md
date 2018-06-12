@@ -356,7 +356,9 @@ let initial = if arguments.len > 0: parseInt($arguments[0])
 
 main(initial)
 
-### Results on i5-5257U (Broadwell mobile dual core 2.7 turbo 3.1Ghz) 
+## Results on i5-5257U (Broadwell mobile dual core 2.7 turbo 3.1Ghz) 
+# Note that since Haswell, Intel CPU are significantly improed on Switch prediction
+# This probably won't carry to ARM devices 
 
 # Warmup: 4.081501s
 # result: -14604293096444
