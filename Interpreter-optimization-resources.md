@@ -6,7 +6,7 @@ Target audience is Nimbus developers.
 | Description                                                                                                                                                                                                                 | Link                                                                                                                    |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Basic overview of computed gotos | https://eli.thegreenplace.net/2012/07/12/computed-goto-for-efficient-dispatch-tables |
-| Optimizing direct threaded code by selective inlining | http://flint.cs.yale.edu/jvmsem/doc/threaded.ps |
+| Optimizing direct threaded code by selective inlining (Paper from 1998 which includes JIT introduction with code!)| http://flint.cs.yale.edu/jvmsem/doc/threaded.ps |
 | Design of a bytecode interpreter, including Stack vs Register, how to represent values (single type, tagged unions, untagged union, interface/virtual function)                                                             | http://gameprogrammingpatterns.com/bytecode.html                                                                        |
 | Writing a fast interpreter: control-flow graph optimization from LuaJIT author                                                                                                                                              | http://lua-users.org/lists/lua-l/2011-02/msg00742.html                                                                  |
 | In-depth dive on how to write an emulator                                                                                                                                                                                   | http://fms.komkon.org/EMUL8/HOWTO.html                                                                                  |
@@ -38,8 +38,21 @@ Context threading is a promising alternative to Direct/Indirect/Call/Token/Subro
 that makes interpretation nice with the hardware branch predictor. Practical implementation wanted:
 
   - [Web version of the thesis by Zalewski](http://www.cs.toronto.edu/~matz/dissertation/matzDissertation-latex2html/node7.html)
+  - [Paper](http://www.cs.toronto.edu/~matz/pubs/demkea_context.pdf)
   - [Powerpoint](https://webdocs.cs.ualberta.ca/~amaral/cascon/CDP05/slides/CDP05-berndl.pdf)
   - [Review / Critic](https://www.complang.tuwien.ac.at/anton/lvas/sem06w/fest.pdf)
+
+Basically, instead of computed goto, you have computed "call" and each section called is ended by
+the ret (return) instruction. Note that it the address called is still inline, there is no parameter pushed on the stack.
+The trick is that CPU has the following types of predictors:
+
+• Linear or straight-line code
+• Conditional branches
+• Calls and Returns
+• Indirect branches
+
+But direct threaded code / computed goto only makes use of indirect branches (goto). Context Threading seems to reduce
+cache misses by up to 95%.
 
 ## Codebases
 
