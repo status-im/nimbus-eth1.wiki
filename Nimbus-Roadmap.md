@@ -98,8 +98,17 @@ tasks are specified in the same level of detail.
 
 ### 9. Test suite
   Sub-tasks:
-  - CI tests for all libraries
-  - Validate that the entire history of Ethereum can be executed by Nimbus
+  * [X] CI tests for Genesis
+  * [X] CI tests for VM JSON tests
+  * [X] CI tests for storage backends
+  * [X] CI tests for stack functionality
+  * [X] CI tests for code stream
+  * [X] CI tests for VM memory
+  * [X] CI tests for VM opcodes
+  * [ ] CI tests for GeneralStateTests JSON tests
+  * [ ] CI tests for other libraries
+  * [ ] Validate that the entire history of Ethereum can be executed by Nimbus
+
   - Check that we fit in a certain memory/compute budget?
 
 
