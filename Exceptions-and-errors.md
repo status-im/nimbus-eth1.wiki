@@ -1,3 +1,8 @@
+Must-read:
+
+- http://joeduffyblog.com/2016/02/07/the-error-model/
+- https://gist.github.com/zah/d2d729b39d95a1dfedf8183ca35043b3
+
 [Draft]
 
 1) We start actively discriminating between recoverable and non-recoverable errors when we discuss things.
