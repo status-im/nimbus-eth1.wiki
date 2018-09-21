@@ -1,5 +1,3 @@
-Depends on https://github.com/status-im/nim-eth-p2p/pull/38
-
 1. Launch a local eth node, e.g:
 ```
 geth --gcmode archive
