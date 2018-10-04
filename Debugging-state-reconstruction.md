@@ -1,3 +1,5 @@
+Nimbus will start sync automatically as soon as it connects to enough peers. However if you want to run a clean experiment with networking factored out, you can start nimbus with discovery disabled and a single other eth node to sync from. To do so:
+
 1. Launch a local eth node, e.g:
 ```
 geth --gcmode archive
