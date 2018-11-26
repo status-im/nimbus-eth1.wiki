@@ -13,7 +13,12 @@ nim c -o:build/decompile_smart_contract -r examples/decompile_smart_contract.nim
 Run Ethereum [JSON-based general state tests](https://github.com/ethereum/tests/):
 ```
 mkdir -p build
-nim c -o:build/test_generalstate_json -r --experimental:forLoopMacros tests/test_generalstate_json.nim
+nim c -o:build/test_generalstate_json -r tests/test_generalstate_json.nim
+```
+
+Build and run an individual test:
+```
+nim c -o:build/test_generalstate_json -r tests/test_generalstate_json.nim tests/fixtures/GeneralStateTests/stAttackTest/ContractCreationSpam.json
 ```
 
 ## VMTests
