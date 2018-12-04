@@ -169,3 +169,11 @@ When compiling using Nim with `debug`, Chronicles defaults to displaying debug a
 #### Colours
 
 Some terminals don't support colour output and in this case you will see lots of extra characters that makes it difficult to read messages. To turn colouring off, you can use: `-d:chronicles_sinks=textlines[nocolors, stdout]`
+
+## Testing in other clients
+
+### py-evm
+
+```sh
+pytest -s -k fixtures/GeneralStateTests/stRefundTest/refund_OOG.json
+```
